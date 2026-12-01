@@ -1,3 +1,5 @@
+<img width="1498" height="1050" alt="Technical Drawing with Kaviya Jothi Title Block (1)" src="https://github.com/user-attachments/assets/7b73d8e6-1ba2-4e6d-96e8-fec4d3d3aeac" />
+<img width="1498" height="1050" alt="Technical Drawing with Kaviya Jothi Title Block (1)" src="https://github.com/user-attachments/assets/9934d88f-ab69-4a2d-b3eb-8dd767453f7f" />
 # EX No.4.2. CUT SECTION OF SOLIDS
 ## DATE:
 
@@ -42,7 +44,7 @@ To create the solid model from given drawing and section the solid model
 ![image](https://user-images.githubusercontent.com/113594316/199409656-c021c100-857a-4ae4-9752-9ae59465c9c2.png)
 
 ## OUTPUT:
-
+<img width="1517" height="1037" alt="Goblet CAD Drawing by Kaviya Jothi" src="https://github.com/user-attachments/assets/2487a8b8-7f2e-42d1-a253-f6055de6f3d6" />
 
 ## RESULT:
 Thus, the cut section for solid model is created.
