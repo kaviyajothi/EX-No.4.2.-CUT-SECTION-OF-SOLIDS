@@ -1,5 +1,4 @@
-<img width="1498" height="1050" alt="Technical Drawing with Kaviya Jothi Title Block (1)" src="https://github.com/user-attachments/assets/7b73d8e6-1ba2-4e6d-96e8-fec4d3d3aeac" />
-<img width="1498" height="1050" alt="Technical Drawing with Kaviya Jothi Title Block (1)" src="https://github.com/user-attachments/assets/9934d88f-ab69-4a2d-b3eb-8dd767453f7f" />
+ 
 # EX No.4.2. CUT SECTION OF SOLIDS
 ## DATE:
 
